@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_vpc_endpoint" {
-  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=aws/vpc-endpoint/v1.0.0"
+  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=aws/vpc-endpoint/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -59,6 +59,7 @@ No modules.
 
 | Name | Description |
 |------|-------------|
+| <a name="output_endpoint_arn"></a> [endpoint\_arn](#output\_endpoint\_arn) | VPC endpoint arns |
 | <a name="output_endpoints"></a> [endpoints](#output\_endpoints) | Array containing the full resource object and attributes for all endpoints created |
 | <a name="output_security_group_arn"></a> [security\_group\_arn](#output\_security\_group\_arn) | Amazon Resource Name (ARN) of the security group |
 | <a name="output_security_group_id"></a> [security\_group\_id](#output\_security\_group\_id) | ID of the security group |
@@ -66,6 +67,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2024-10-09)
+
+- [PR #2](https://github.com/techpivot/terraform-modules-demo/pull/2) - feat: update required Terraform version and add VPC endpoint ARN output
+- feat: add new output for VPC endpoint ARN
 
 ## `v1.0.0` (2024-10-09)
 

@@ -9,7 +9,7 @@
 <li><a href="/techpivot/terraform-modules-demo/wiki/s3-bucket-object#usage">Usage</a></li>
 <li><a href="/techpivot/terraform-modules-demo/wiki/s3-bucket-object#attributes">Attributes</a></li>
 <li><a href="/techpivot/terraform-modules-demo/wiki/s3-bucket-object#changelog">Changelog</a>
-<ul><li><a href="/techpivot/terraform-modules-demo/wiki/s3-bucket-object#v100-2024-10-09">v1.0.0 (2024-10-09)</a></li></ul>
+<ul><li><a href="/techpivot/terraform-modules-demo/wiki/s3-bucket-object#v101-2024-10-09">v1.0.1 (2024-10-09)</a></li><li><a href="/techpivot/terraform-modules-demo/wiki/s3-bucket-object#v100-2024-10-09">v1.0.0 (2024-10-09)</a></li></ul>
 </li>
 </ul>
 </details>
@@ -20,7 +20,7 @@
 <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#usage">Usage</a></li>
 <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#attributes">Attributes</a></li>
 <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#changelog">Changelog</a>
-<ul><li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#v100-2024-10-09">v1.0.0 (2024-10-09)</a></li></ul>
+<ul><li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#v110-2024-10-09">v1.1.0 (2024-10-09)</a></li><li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#v100-2024-10-09">v1.0.0 (2024-10-09)</a></li></ul>
 </li>
 </ul>
 </details>
