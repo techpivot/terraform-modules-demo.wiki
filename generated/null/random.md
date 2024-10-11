@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "null_random" {
-  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=null/random/v1.2.0"
+  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=null/random/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -49,12 +49,7 @@ No inputs.
 
 # Changelog
 
-## `v1.2.0` (2024-10-11)
-
-- [PR #4](https://github.com/techpivot/terraform-modules-demo/pull/4) - feat: add another demo module null/random
-- feat: add another demo module null/random<br><br>- Introduced a new demo module for testing purposes.<br>- This module will be used for random functionality testing.
-
-## `v1.1.0` (2024-10-10)
+## `v1.1.0` (2024-10-11)
 
 - [PR #4](https://github.com/techpivot/terraform-modules-demo/pull/4) - feat: add another demo module null/random
 - feat: add another demo module null/random<br><br>- Introduced a new demo module for testing purposes.<br>- This module will be used for random functionality testing.
