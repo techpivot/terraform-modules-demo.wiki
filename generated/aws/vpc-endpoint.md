@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_vpc_endpoint" {
-  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=aws/vpc-endpoint/v1.1.0"
+  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=aws/vpc-endpoint/v1.1.1"
 
   # See inputs below for additional required parameters
 }
@@ -18,13 +18,13 @@ module "aws_vpc_endpoint" {
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.46 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.47 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.46 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.47 |
 
 ## Modules
 
@@ -68,6 +68,10 @@ No modules.
 
 # Changelog
 
+## `v1.1.1` (2024-10-15)
+
+- [PR #6](https://github.com/techpivot/terraform-modules-demo/pull/6) - chore: bump AWS required provider version
+
 ## `v1.1.0` (2024-10-09)
 
 - [PR #2](https://github.com/techpivot/terraform-modules-demo/pull/2) - feat: update required Terraform version and add VPC endpoint ARN output
@@ -76,3 +80,5 @@ No modules.
 ## `v1.0.0` (2024-10-09)
 
 - [PR #1](https://github.com/techpivot/terraform-modules-demo/pull/1) - docs: update readme with demo notice
+
+<h4 align="center"><sub align="middle">Powered by <img src="https://raw.githubusercontent.com/techpivot/terraform-module-releaser/refs/heads/main/assets/github-mark.png" height="16" width="12" align="top" /> <a href="https://github.com/techpivot/terraform-module-releaser">techpivot/terraform-module-releaser</a></sub></h4>
