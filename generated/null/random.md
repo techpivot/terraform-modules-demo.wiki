@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "null_random" {
-  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=null/random/v1.1.0"
+  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=null/random/v1.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -37,7 +37,9 @@ No modules.
 
 ## Inputs
 
-No inputs.
+| Name | Description | Type | Default | Required |
+|------|-------------|------|---------|:--------:|
+| <a name="input_length"></a> [length](#input\_length) | The length of the string | `string` | `16` | no |
 
 ## Outputs
 
@@ -48,6 +50,10 @@ No inputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.2.0` (2024-10-15)
+
+- [PR #5](https://github.com/techpivot/terraform-modules-demo/pull/5) - feat: allow random string length to be configurable
 
 ## `v1.1.0` (2024-10-11)
 

@@ -31,7 +31,7 @@
 <li><a href="/techpivot/terraform-modules-demo/wiki/random#usage">Usage</a></li>
 <li><a href="/techpivot/terraform-modules-demo/wiki/random#attributes">Attributes</a></li>
 <li><a href="/techpivot/terraform-modules-demo/wiki/random#changelog">Changelog</a>
-<ul><li><a href="/techpivot/terraform-modules-demo/wiki/random#v110-2024-10-11">v1.1.0 (2024-10-11)</a></li><li><a href="/techpivot/terraform-modules-demo/wiki/random#v100-2024-10-10">v1.0.0 (2024-10-10)</a></li></ul>
+<ul><li><a href="/techpivot/terraform-modules-demo/wiki/random#v120-2024-10-15">v1.2.0 (2024-10-15)</a></li><li><a href="/techpivot/terraform-modules-demo/wiki/random#v110-2024-10-11">v1.1.0 (2024-10-11)</a></li><li><a href="/techpivot/terraform-modules-demo/wiki/random#v100-2024-10-10">v1.0.0 (2024-10-10)</a></li></ul>
 </li>
 </ul>
 </details>
