@@ -26,6 +26,7 @@
         <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#attributes">Attributes</a></li>
         <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#changelog">Changelog</a>
           <ul>
+            <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#v112-2024-10-17">v1.1.2 (2024-10-17)</a></li>
             <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#v111-2024-10-15">v1.1.1 (2024-10-15)</a></li>
             <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#v110-2024-10-09">v1.1.0 (2024-10-09)</a></li>
             <li><a href="/techpivot/terraform-modules-demo/wiki/vpc-endpoint#v100-2024-10-09">v1.0.0 (2024-10-09)</a></li>

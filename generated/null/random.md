@@ -64,5 +64,3 @@ No modules.
 
 - [PR #4](https://github.com/techpivot/terraform-modules-demo/pull/4) - feat: add another demo module null/random
 - feat: add another demo module null/random<br><br>- Introduced a new demo module for testing purposes.<br>- This module will be used for random functionality testing.
-
-<h4 align="center"><sub align="middle">Powered by <img src="https://raw.githubusercontent.com/techpivot/terraform-module-releaser/refs/heads/main/assets/github-mark.png" height="16" width="12" align="top" /> <a href="https://github.com/techpivot/terraform-module-releaser">techpivot/terraform-module-releaser</a></sub></h4>
