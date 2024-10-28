@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_s3_bucket_object" {
-  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=aws/s3-bucket-object/v1.0.1"
+  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=aws/s3-bucket-object/v1.0.2"
 
   # See inputs below for additional required parameters
 }
@@ -18,13 +18,13 @@ module "aws_s3_bucket_object" {
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.26 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.27 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.26 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.27 |
 
 ## Modules
 
@@ -78,6 +78,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.2` (2024-10-28)
+
+- [PR #9](https://github.com/techpivot/terraform-modules-demo/pull/9) - chore: update aws/vpc-endpoint module version and clean up assets
+- chore: bump version for s3-bucket-object
 
 ## `v1.0.1` (2024-10-09)
 
