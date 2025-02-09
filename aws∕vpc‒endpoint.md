@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_vpc_endpoint" {
-  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=aws/vpc-endpoint/v1.1.3"
+  source = "git::ssh://git@github.com/techpivot/terraform-modules-demo.git?ref=aws/vpc-endpoint/v1.1.3"
 
   # See inputs below for additional required parameters
 }

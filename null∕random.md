@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "null_random" {
-  source = "git::https://github.com/techpivot/terraform-modules-demo.git?ref=null/random/v1.2.0"
+  source = "git::ssh://git@github.com/techpivot/terraform-modules-demo.git?ref=null/random/v1.2.0"
 
   # See inputs below for additional required parameters
 }
