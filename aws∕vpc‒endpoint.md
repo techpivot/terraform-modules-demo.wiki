@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_vpc_endpoint" {
-  source = "git::ssh://git@github.com/techpivot/terraform-modules-demo.git?ref=aws/vpc-endpoint/v1.1.4"
+  source = "git::ssh://git@github.com/techpivot/terraform-modules-demo.git?ref=aws/vpc-endpoint/v1.1.5"
 
   # See inputs below for additional required parameters
 }
@@ -49,7 +49,7 @@ No modules.
 | <a name="input_security_group_name"></a> [security\_group\_name](#input\_security\_group\_name) | Name to use on security group created. Conflicts with `security_group_name_prefix` | `string` | `null` | no |
 | <a name="input_security_group_name_prefix"></a> [security\_group\_name\_prefix](#input\_security\_group\_name\_prefix) | Name prefix to use on security group created. Conflicts with `security_group_name` | `string` | `null` | no |
 | <a name="input_security_group_rules"></a> [security\_group\_rules](#input\_security\_group\_rules) | Security group rules to add to the security group created | `any` | `{}` | no |
-| <a name="input_security_group_tags"></a> [security\_group\_tags](#input\_security\_group\_tags) | A map of additional tags to add to the security group created. Bump | `map(string)` | `{}` | no |
+| <a name="input_security_group_tags"></a> [security\_group\_tags](#input\_security\_group\_tags) | A map of additional tags to add to the security group created. Bump 2 | `map(string)` | `{}` | no |
 | <a name="input_subnet_ids"></a> [subnet\_ids](#input\_subnet\_ids) | Default subnets IDs to associate with the VPC endpoints | `list(string)` | `[]` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | A map of tags to use on all resources | `map(string)` | `{}` | no |
 | <a name="input_timeouts"></a> [timeouts](#input\_timeouts) | Define maximum timeout for creating, updating, and deleting VPC endpoint resources | `map(string)` | `{}` | no |
@@ -67,6 +67,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.5` (2025-02-26)
+
+- :twisted_rightwards_arrows:**[PR #12](https://github.com/techpivot/terraform-modules-demo/pull/12)** - test: debugging outputs with changed module
+- chore: update terraform-module-releaser to v1.4.1 and add debug outputs; modify security group tags description
 
 ## `v1.1.4` (2025-02-26)
 
