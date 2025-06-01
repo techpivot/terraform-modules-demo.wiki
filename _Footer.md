@@ -1,4 +1,4 @@
 <!--
 <h4 align="center">Powered by <img src="https://raw.githubusercontent.com/techpivot/terraform-module-releaser/refs/heads/main/assets/github-mark-12x14.png" height="14" width="12" align="top" /> <a href="https://github.com/techpivot/terraform-module-releaser">techpivot/terraform-module-releaser</a></h4>
 -->
-<h4 align="center">Powered by:&nbsp;&nbsp;<a href="https://github.com/techpivot/terraform-module-releaser"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" height="14" width="14" align="center" /></a> <a href="https://github.com/techpivot/terraform-module-releaser">techpivot/terraform-module-releaser</a></h4>
+<h4 align="center">Powered by:&nbsp;&nbsp;<a href="https://github.com/techpivot/terraform-module-releaser"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" height="16" width="16" align="center" /></a> <a href="https://github.com/techpivot/terraform-module-releaser">techpivot/terraform-module-releaser</a></h4>
