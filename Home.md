@@ -8,7 +8,7 @@ providing an overview of their functionality and the latest versions.
 | Module Name | Latest Version |
 | -- | -- |
 | [aws/s3-bucket-object](/techpivot/terraform-modules-demo/wiki/aws∕s3‒bucket‒object) | v1.0.2 |
-| [aws/vpc-endpoint](/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint) | v1.1.5 |
+| [aws/vpc-endpoint](/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint) | v1.1.6 |
 | [null/random](/techpivot/terraform-modules-demo/wiki/null∕random) | v1.2.0 |
 
 ## How to Use
