@@ -27,11 +27,11 @@
         <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint#attributes">Attributes</a></li>
         <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint#changelog">Changelog</a>
           <ul>
+               <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint#v118-2025-12-15">v1.1.8 (2025-12-15)</a></li>
                <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint#v117-2025-12-15">v1.1.7 (2025-12-15)</a></li>
                <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint#v116-2025-12-15">v1.1.6 (2025-12-15)</a></li>
                <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint#v115-2025-02-26">v1.1.5 (2025-02-26)</a></li>
                <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint#v114-2025-02-26">v1.1.4 (2025-02-26)</a></li>
-               <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕vpc‒endpoint#v113-2024-10-17">v1.1.3 (2024-10-17)</a></li>
           </ul>
         </li>
       </ul>
