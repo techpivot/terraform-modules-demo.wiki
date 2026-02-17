@@ -11,6 +11,7 @@
         <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕s3‒bucket‒object#attributes">Attributes</a></li>
         <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕s3‒bucket‒object#changelog">Changelog</a>
           <ul>
+               <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕s3‒bucket‒object#v200-2026-02-17">v2.0.0 (2026-02-17)</a></li>
                <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕s3‒bucket‒object#v102-2024-10-28">v1.0.2 (2024-10-28)</a></li>
                <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕s3‒bucket‒object#v101-2024-10-09">v1.0.1 (2024-10-09)</a></li>
                <li><a href="/techpivot/terraform-modules-demo/wiki/aws∕s3‒bucket‒object#v100-2024-10-09">v1.0.0 (2024-10-09)</a></li>

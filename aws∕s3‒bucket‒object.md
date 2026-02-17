@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_s3_bucket_object" {
-  source = "git::ssh://git@github.com/techpivot/terraform-modules-demo.git?ref=aws/s3-bucket-object/v1.0.2"
+  source = "git::ssh://git@github.com/techpivot/terraform-modules-demo.git?ref=aws/s3-bucket-object/v2.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -78,6 +78,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.0.0` (2026-02-17)
+
+- :twisted_rightwards_arrows:**[PR #18](https://github.com/techpivot/terraform-modules-demo/pull/18)** - Update to latest 2.0
+- feat!: Test breaking change
 
 ## `v1.0.2` (2024-10-28)
 
